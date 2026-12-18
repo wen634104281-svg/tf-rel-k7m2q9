@@ -1,9 +1,9 @@
 {
-  "versionCode": 358,
-  "versionName": "2.9.43",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/wen634104281-svg/tf-rel-k7m2q9@main/a9f3k7m2/apk/tingfeng-2.9.43.apk",
-  "changelog": "更新通道改用 gh-proxy 优先，安装包双通道自动切换",
+  "versionCode": 360,
+  "versionName": "2.9.45",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/wen634104281-svg/tf-rel-k7m2q9@main/a9f3k7m2/apk/tingfeng-2.9.45.apk",
+  "changelog": "移动数据下检查更新改为并行请求，1 秒内出结果",
   "force": false,
   "size": 16275261,
-  "sha256": "d4e13fc082f4e4e800b99ff7b817e7c596af29a319f24f0b8698afcec2089d6a"
+  "sha256": "b4283743e7c618259e16f93a1fbf5b8cefe6daaebb459e81ca42048b94ec801a"
 }
