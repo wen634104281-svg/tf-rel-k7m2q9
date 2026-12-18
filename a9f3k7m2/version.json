@@ -1,9 +1,9 @@
 {
-  "versionCode": 361,
-  "versionName": "2.9.46",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/wen634104281-svg/tf-rel-k7m2q9@main/a9f3k7m2/apk/tingfeng-2.9.46.apk",
-  "changelog": "检查更新增加通道日志，便于排查",
+  "versionCode": 362,
+  "versionName": "2.9.47",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/wen634104281-svg/tf-rel-k7m2q9@main/a9f3k7m2/apk/tingfeng-2.9.47.apk",
+  "changelog": "移动数据更新验证版：看到这个弹窗就说明外网通道通了",
   "force": false,
   "size": 16275261,
-  "sha256": "1e33457f69081fd941f11547eed956edf1c20e35361ceb98b5070642b37c0fbd"
+  "sha256": "e9adbd4cc94450c1a01d37ef4550bbf2236b3985296111257b83ebfa8d05f29a"
 }
