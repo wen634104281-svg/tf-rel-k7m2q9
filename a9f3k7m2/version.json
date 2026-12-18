@@ -1,9 +1,9 @@
 {
-  "versionCode": 355,
-  "versionName": "2.9.40",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/wen634104281-svg/tf-rel-k7m2q9@main/a9f3k7m2/apk/tingfeng-2.9.40.apk",
-  "changelog": "设置页新增「检查更新」入口，可手动触发",
+  "versionCode": 356,
+  "versionName": "2.9.41",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/wen634104281-svg/tf-rel-k7m2q9@main/a9f3k7m2/apk/tingfeng-2.9.41.apk",
+  "changelog": "支持移动数据更新：新增公开分发通道（jsDelivr 加速）",
   "force": false,
   "size": 16275261,
-  "sha256": "603b519207329a121cb0f48d0d6ca86951c78af15c68844238023ac270804e5e"
+  "sha256": "6cafa76d8794eafd7bb674cbdd29e19a150bb75afd2412176214c8c900a02da9"
 }
