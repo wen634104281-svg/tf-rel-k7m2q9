@@ -1,9 +1,9 @@
 {
-  "versionCode": 360,
-  "versionName": "2.9.45",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/wen634104281-svg/tf-rel-k7m2q9@main/a9f3k7m2/apk/tingfeng-2.9.45.apk",
-  "changelog": "移动数据下检查更新改为并行请求，1 秒内出结果",
+  "versionCode": 361,
+  "versionName": "2.9.46",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/wen634104281-svg/tf-rel-k7m2q9@main/a9f3k7m2/apk/tingfeng-2.9.46.apk",
+  "changelog": "检查更新增加通道日志，便于排查",
   "force": false,
   "size": 16275261,
-  "sha256": "b4283743e7c618259e16f93a1fbf5b8cefe6daaebb459e81ca42048b94ec801a"
+  "sha256": "1e33457f69081fd941f11547eed956edf1c20e35361ceb98b5070642b37c0fbd"
 }
