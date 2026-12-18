@@ -1,9 +1,9 @@
 {
-  "versionCode": 356,
-  "versionName": "2.9.41",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/wen634104281-svg/tf-rel-k7m2q9@main/a9f3k7m2/apk/tingfeng-2.9.41.apk",
-  "changelog": "支持移动数据更新：新增公开分发通道（jsDelivr 加速）",
+  "versionCode": 357,
+  "versionName": "2.9.42",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/wen634104281-svg/tf-rel-k7m2q9@main/a9f3k7m2/apk/tingfeng-2.9.42.apk",
+  "changelog": "支持移动数据更新：新增 GitHub 原始地址 + gh-proxy 兜底",
   "force": false,
   "size": 16275261,
-  "sha256": "6cafa76d8794eafd7bb674cbdd29e19a150bb75afd2412176214c8c900a02da9"
+  "sha256": "d1f7dea5db688e965b2c2db35e3f70eb07aad03584743914884e04a9a5738375"
 }
